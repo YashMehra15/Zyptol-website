@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zyptol Home - Thoughtful cleaning for every corner of your home.">
+  <title>Zyptol Home | Clean with More Thought</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+   <header class="header">
+    <div class="container">
+        <!-- Yahan logo ya brand name hoga -->
+    <nav class="navbar">
+      <a href="#home" class="logo">
+    <img src="images/zyptol-logo.jpeg" alt="Zyptol Home Logo">
+</a>
+
+      <div class="nav-links">
+        <a href="#shop">Shop</a>
+        <a href="#combos">Combos</a>
+        <a href="#refills">Refills</a>
+        <a href="#rooms">By Room</a>
+        <a href="#bulk">Bulk / B2B</a>
+        <a href="#advertise">Advertise</a>
+        <a href="about.html">Our Story</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#shop">Explore</a>
+        <button class="cart-button" id="open-cart" type="button">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A FRESH WAY TO CLEAN</p>
+
+        <h1>Clean with <br><span>more thought.</span></h1>
+
+        <p class="hero-description">
+          Everyday cleaning essentials, thoughtfully made
+          for a cleaner home and a better tomorrow.
+        </p>
+
+        <a href="#shop" class="primary-button">Shop Now →</a>
+
+        <p class="hero-note">Simple choices. Thoughtful living.</p>
+
+        <div class="countdown-card" role="timer" aria-label="Countdown to the Zyptol Home launch">
+          <p class="cd-label" id="cdLabel">Launching in</p>
+          <div class="cd-grid">
+            <div class="cd-box"><span id="days">00</span><small>Days</small></div>
+            <div class="cd-box"><span id="hours">00</span><small>Hours</small></div>
+            <div class="cd-box"><span id="minutes">00</span><small>Minutes</small></div>
+            <div class="cd-box"><span id="seconds">00</span><small>Seconds</small></div>
+          </div>
+          <p class="cd-note" id="cdNote">Official launch: 4 January 2027, 12:00 AM IST</p>
+          <p class="cd-live" id="cdLive" hidden>We're Live! Zyptol Home has officially launched.</p>
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="images/zyptol-five-products-hero.webp"
+          alt="Five Zyptol Home cleaning products together"
+        >
+      </div>
+    </section>
+
+
+    <!-- BRAND BENEFITS -->
+    <section class="benefits">
+      <div class="benefit">
+        <span>✦</span>
+        <h3>Everyday Essentials</h3>
+        <p>Made for daily home care.</p>
+      </div>
+
+      <div class="benefit">
+        <span>♻</span>
+        <h3>Refill Friendly</h3>
+        <p>Explore convenient refill options.</p>
+      </div>
+
+      <div class="benefit">
+        <span>⌂</span>
+        <h3>For Every Corner</h3>
+        <p>Solutions for your entire home.</p>
+      </div>
+
+      <div class="benefit">
+        <span>♡</span>
+        <h3>Thoughtful Living</h3>
+        <p>Small choices, meaningful impact.</p>
+      </div>
+    </section>
+
+
+<!-- OUR STORY SECTION -->
+<section class="our-story" id="our-story">
+    <div class="container">
+
+        <div class="story-heading">
+            <span class="story-label">THE ZYPTOL PROMISE</span>
+            <h2>Making Everyday Home Cleaning More Thoughtful</h2>
+            <p>
+                At Zyptol Home, we believe that a clean home should
+                also mean thoughtful choices. We bring together
+                effective cleaning solutions and mindful everyday living.
+            </p>
+        </div>
+
+        <div class="story-cards">
+
+            <div class="story-card">
+                <h3>Our Mission</h3>
+                <p>
+                    To make everyday home cleaning simple, effective
+                    and thoughtful through reliable cleaning solutions.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <h3>Our Vision</h3>
+                <p>
+                    To create cleaner homes and encourage a more
+                    conscious approach to everyday living.
+                </p>
+            </div>
+
+            <div class="story-card">
+                <h3>Our Approach</h3>
+                <p>
+                    We focus on quality, convenience and thoughtful
+                    choices in every product we create.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- SHOP PRODUCTS -->
+    <section class="products section-padding" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE EVERYDAY COLLECTION</p>
+        <h2>Meet your cleaning essentials.</h2>
+        <p>Thoughtfully selected for every cleaning need.</p>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <img src="images/dishwash-gel.webp" alt="Dishwash Gel">
+          <div class="product-info">
+            <p class="product-category">KITCHEN CARE</p>
+            <h3>Dishwash Gel</h3>
+            <p>For your everyday dish cleaning.</p>
+            <div class="product-bottom">
+              <span>[PRICE]</span>
+              <button class="add-to-cart" data-product="Dishwash Gel">Add to Cart</button>
+            </div>
+            <a href="#" class="small-link combo-add">Add to Combo +</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/hand-wash.webp" alt="Hand Wash">
+          <div class="product-info">
+            <p class="product-category">PERSONAL CARE</p>
+            <h3>Hand Wash</h3>
+            <p>A simple essential for everyday hand care.</p>
+            <div class="product-bottom">
+              <span>[PRICE]</span>
+              <button class="add-to-cart" data-product="Hand Wash">Add to Cart</button>
+            </div>
+            <a href="#" class="small-link combo-add">Add to Combo +</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/glass-cleaner.webp" alt="Glass Cleaner">
+          <div class="product-info">
+            <p class="product-category">SURFACE CARE</p>
+            <h3>Glass Cleaner</h3>
+            <p>For your everyday glass cleaning needs.</p>
+            <div class="product-bottom">
+              <span>[PRICE]</span>
+              <button class="add-to-cart" data-product="Glass Cleaner">Add to Cart</button>
+            </div>
+            <a href="#" class="small-link combo-add">Add to Combo +</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/toilet-cleaner.webp" alt="Toilet Cleaner">
+          <div class="product-info">
+            <p class="product-category">BATHROOM CARE</p>
+            <h3>Toilet Cleaner</h3>
+            <p>An essential for bathroom cleaning.</p>
+            <div class="product-bottom">
+              <span>[PRICE]</span>
+              <button class="add-to-cart" data-product="Toilet Cleaner">Add to Cart</button>
+            </div>
+            <a href="#" class="small-link combo-add">Add to Combo +</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="images/floor-cleaner.webp" alt="Floor Cleaner">
+          <div class="product-info">
+            <p class="product-category">HOME CARE</p>
+            <h3>Floor Cleaner</h3>
+            <p>For everyday floor cleaning.</p>
+            <div class="product-bottom">
+              <span>[PRICE]</span>
+              <button class="add-to-cart" data-product="Floor Cleaner">Add to Cart</button>
+            </div>
+            <a href="#" class="small-link combo-add">Add to Combo +</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- SHOP BY ROOM -->
+    <section class="rooms section-padding" id="rooms">
+      <div class="section-heading">
+        <p class="eyebrow">CLEANING MADE SIMPLE</p>
+        <h2>Shop by room.</h2>
+        <p>Find the right essentials for every space.</p>
+      </div>
+
+      <div class="room-grid">
+        <a href="#" class="room-card kitchen" data-collection="kitchen">
+          <div>
+            <p>01</p>
+            <h3>Kitchen</h3>
+            <span>Explore essentials →</span>
+          </div>
+        </a>
+
+        <a href="#" class="room-card bathroom" data-collection="bathroom">
+          <div>
+            <p>02</p>
+            <h3>Bathroom</h3>
+            <span>Explore essentials →</span>
+          </div>
+        </a>
+
+        <a href="#" class="room-card living" data-collection="living">
+          <div>
+            <p>03</p>
+            <h3>Living Room</h3>
+            <span>Explore essentials →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+
+    <!-- SHOP BY CONCERN -->
+    <section class="concerns section-padding">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT NEEDS A LITTLE CARE?</p>
+        <h2>Shop by concern.</h2>
+      </div>
+
+      <div class="concern-grid">
+        <a href="#" data-collection="grease">Grease & Kitchen Mess <span>→</span></a>
+        <a href="#" data-collection="stains">Everyday Stains <span>→</span></a>
+        <a href="#" data-collection="dust">Dust & Surfaces <span>→</span></a>
+        <a href="#" data-collection="daily">Daily Home Cleaning <span>→</span></a>
+      </div>
+    </section>
+
+
+    <!-- BUILD YOUR OWN COMBO -->
+    <section class="combo section-padding" id="combos">
+      <div class="combo-content">
+        <p class="eyebrow">A LITTLE MORE VALUE</p>
+        <h2>Build your own cleaning combo.</h2>
+        <p>
+          Pick your everyday favourites and create a cleaning
+          bundle that works for your home.
+        </p>
+        <p class="combo-offer">[COMBO DISCOUNT] OFF</p>
+        <a href="#" class="primary-button" id="open-combo">Build Your Combo →</a>
+      </div>
+
+      <div class="combo-image">
+        <img src="images/cleaning-combo.webp" alt="Zyptol Home cleaning combo">
+      </div>
+    </section>
+
+
+    <!-- REFILLS -->
+    <section class="refills section-padding" id="refills">
+      <div class="refill-image">
+        <img src="images/refill.webp" alt="Cleaning product refill pouches">
+      </div>
+
+      <div class="refill-content">
+        <p class="eyebrow">REFILL. REUSE. REPEAT.</p>
+        <h2>Good cleaning deserves a refill.</h2>
+        <p>
+          Keep your favourite cleaning essentials ready
+          with convenient refill options.
+        </p>
+        <p>Available size: [REFILL SIZE]</p>
+        <a href="#" class="primary-button" id="open-refills">Explore Refills →</a>
+      </div>
+    </section>
+
+
+    <!-- BULK / B2B -->
+    <section class="bulk section-padding" id="bulk">
+      <p class="eyebrow">FOR BUSINESSES & BULK BUYERS</p>
+      <h2>Cleaning solutions beyond home.</h2>
+      <p>
+        Looking for cleaning essentials in larger quantities?
+        Let's find the right solution for your business.
+      </p>
+      <a href="#" class="primary-button wa-link" data-type="enquiry">
+        Enquire for Bulk Orders →
+      </a>
+      <p class="small-note">[B2B DETAILS]</p>
+    </section>
+
+
+    <!-- ADVERTISE -->
+    <section class="advertise section-padding" id="advertise">
+      <div class="advertise-content">
+        <p class="eyebrow">A NEW WAY TO CONNECT</p>
+        <h2>Your brand. A part of everyday homes.</h2>
+        <p>
+          Explore bottle-label advertising opportunities
+          and connect your brand with everyday consumers.
+        </p>
+        <a href="#" class="secondary-button wa-link" data-type="enquiry">
+          Advertise With Us →
+        </a>
+      </div>
+
+      <div class="advertise-image">
+        <img src="images/advertising-bottle.webp" alt="Product bottle label advertising concept">
+      </div>
+    </section>
+
+
+    <!-- DELIVERY BANNER -->
+    <section class="delivery-banner">
+      <p>Thoughtful choices, delivered to your doorstep.</p>
+      <span>[DELIVERY OFFER]</span>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+    <a href="index.html" class="logo">
+        <img src="images/zyptol-logo.jpeg" alt="Zyptol Home Logo">
+    </a>
+
+    <p>Clean with more thought.</p>
+    <p>Everyday essentials for thoughtful living.</p>
+</div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#shop">Shop All</a>
+        <a href="#combos">Combos</a>
+        <a href="#refills">Refills</a>
+        <a href="#rooms">Shop by Room</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Business</h3>
+        <a href="#bulk">Bulk Orders</a>
+        <a href="#advertise">Advertise</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Get in Touch</h3>
+        <a href="#" class="wa-link" data-type="enquiry">Chat on WhatsApp</a>
+        <span class="footer-number" id="footerNumber"></span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Zyptol Home. All rights reserved.</p>
+      <p>Made with thought for everyday living.</p>
+    </div>
+  </footer>
+
+
+  <!-- STICKY MOBILE CART -->
+  <div class="mobile-cart">
+    <button type="button" class="mobile-cart-open" id="open-cart-mobile">View cart (<strong id="mobile-cart-count">0</strong>)</button>
+    <a href="#shop">Continue Shopping</a>
+  </div>
+
+
+
+  <!-- CATEGORY POPUP -->
+  <div class="overlay" id="collection-overlay" hidden>
+    <div class="collection-modal" role="dialog" aria-modal="true" aria-labelledby="collection-title">
+      <button class="close-btn" type="button" id="collection-close" aria-label="Close">&times;</button>
+      <p class="eyebrow" id="collection-eyebrow"></p>
+      <h2 id="collection-title"></h2>
+      <p class="collection-sub" id="collection-sub"></p>
+      <div class="collection-grid" id="collection-grid"></div>
+    </div>
+  </div>
+
+  <!-- COMBO BUILDER POPUP -->
+  <div class="overlay" id="combo-overlay" hidden>
+    <div class="collection-modal combo-modal" role="dialog" aria-modal="true" aria-labelledby="combo-title">
+      <button class="close-btn" type="button" id="combo-close" aria-label="Close">&times;</button>
+      <p class="eyebrow">A LITTLE MORE VALUE</p>
+      <h2 id="combo-title">Build your own combo</h2>
+      <p class="collection-sub" id="combo-sub">Pick at least 2 products and set the quantity for each.</p>
+      <div class="collection-grid" id="combo-grid"></div>
+      <div class="combo-bar">
+        <div><strong id="combo-count">0 items selected</strong><small id="combo-offer"></small></div>
+        <button type="button" class="primary-button" id="combo-add" disabled>Add Combo to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div class="overlay cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your Cart <span id="cart-head-count">(0)</span></h2>
+      <button class="close-btn" type="button" id="cart-close" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-body" id="cart-items"></div>
+    <div class="cart-foot" id="cart-foot">
+      <div class="cart-summary"><span>Total items</span><strong id="cart-total-items">0</strong></div>
+      <a href="#" class="primary-button cart-order" id="cart-order" target="_blank" rel="noopener noreferrer">Order on WhatsApp →</a>
+      <button type="button" class="cart-clear" id="cart-clear">Clear cart</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
