@@ -108,20 +108,20 @@ function renderCart() {
   const adjustmentLabel = method === "UPI" ? "UPI Discount" : (method === "Credit" ? "Credit Card Surcharge" : "Payment Adjustment");
   const adjustmentValue = totals.paymentAdjustment < 0 ? "−" + rupee(Math.abs(totals.paymentAdjustment)) : (totals.paymentAdjustment > 0 ? "+" + rupee(totals.paymentAdjustment) : rupee(0));
   const msg = "🧾 *ZYPTOL HOME — ORDER SUMMARY*\\n" +
-    "━━━━━━━━━━━━━━━━━━━━\\n\\n" +
-    "Hello Zyptol Home!\\nI would like to place the following order:\\n\\n" +
-    "🛍️ *ORDER ITEMS*\\n" + lines + "\\n\\n" +
-    "━━━━━━━━━━━━━━━━━━━━\\n" +
-    "💰 *PRICE BREAKDOWN*\\n\\n" +
-    "Subtotal: " + rupee(totals.subtotal) + "\\n" +
-    "Coupon: " + (activeCoupon || "None") + "\\n" +
-    "Coupon Discount: −" + rupee(totals.couponDiscount) + "\\n" +
-    "Payment Method: " + method + "\\n" +
-    adjustmentLabel + ": " + adjustmentValue + "\\n" +
-    "Delivery Charges: " + rupee(totals.delivery) + "\\n\\n" +
-    "━━━━━━━━━━━━━━━━━━━━\\n" +
-    "✅ *GRAND TOTAL: " + rupee(totals.grandTotal) + "*\\n" +
-    "━━━━━━━━━━━━━━━━━━━━\\n\\n" +
+    "━━━━━━━━━━━━━━━━━━━━\n\n\\n" +
+    "Hello Zyptol Home!\n\nI would like to place the following order:\n\n\n\n" +
+    "🛍️ *ORDER ITEMS*\n\n" + lines + "\n\n\n\n" +
+    "━━━━━━━━━━━━━━━━━━━━\n\n" +
+    "💰 *PRICE BREAKDOWN*\n\n\n\n" +
+    "Subtotal: " + rupee(totals.subtotal) + "\n\n" +
+    "Coupon: " + (activeCoupon || "None") + "\n\n" +
+    "Coupon Discount: −" + rupee(totals.couponDiscount) + "\n\n" +
+    "Payment Method: " + method + "\n\n" +
+    adjustmentLabel + ": " + adjustmentValue + "\n\n" +
+    "Delivery Charges: " + rupee(totals.delivery) + "\n\n\n\n" +
+    "━━━━━━━━━━━━━━━━━━━━\n\n" +
+    "✅ *GRAND TOTAL: " + rupee(totals.grandTotal) + "*\n\n" +
+    "━━━━━━━━━━━━━━━━━━━━\n\n\n\n" +
     "Thank you!";
   $id("cart-order").href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
   saveCart();
