@@ -103,9 +103,26 @@ function renderCart() {
   }
 
   const totals = calculateTotals();
-  const lines = cart.map((i) => "- " + i.name + " x " + i.qty + " @ " + rupee(catalog[i.name].price) + " = " + rupee(catalog[i.name].price * i.qty)).join("\\n");
+  const lines = cart.map((i) => "• *" + i.name + "*\\n  Qty: " + i.qty + " × " + rupee(catalog[i.name].price) + " = *" + rupee(catalog[i.name].price * i.qty) + "*").join("\\n\\n");
   const method = $id("payment-method").value;
-  const msg = "Hello Zyptol Home! I would like to order:\\n" + lines + "\\n\\nSubtotal: " + rupee(totals.subtotal) + "\\nCoupon: " + (activeCoupon || "None") + "\\nCoupon discount: " + rupee(totals.couponDiscount) + "\\nPayment: " + method + "\\nPayment adjustment: " + rupee(totals.paymentAdjustment) + "\\nDelivery: " + rupee(totals.delivery) + "\\nGrand total: " + rupee(totals.grandTotal);
+  const adjustmentLabel = method === "UPI" ? "UPI Discount" : (method === "Credit" ? "Credit Card Surcharge" : "Payment Adjustment");
+  const adjustmentValue = totals.paymentAdjustment < 0 ? "−" + rupee(Math.abs(totals.paymentAdjustment)) : (totals.paymentAdjustment > 0 ? "+" + rupee(totals.paymentAdjustment) : rupee(0));
+  const msg = "🧾 *ZYPTOL HOME — ORDER SUMMARY*\\n" +
+    "━━━━━━━━━━━━━━━━━━━━\\n\\n" +
+    "Hello Zyptol Home!\\nI would like to place the following order:\\n\\n" +
+    "🛍️ *ORDER ITEMS*\\n" + lines + "\\n\\n" +
+    "━━━━━━━━━━━━━━━━━━━━\\n" +
+    "💰 *PRICE BREAKDOWN*\\n\\n" +
+    "Subtotal: " + rupee(totals.subtotal) + "\\n" +
+    "Coupon: " + (activeCoupon || "None") + "\\n" +
+    "Coupon Discount: −" + rupee(totals.couponDiscount) + "\\n" +
+    "Payment Method: " + method + "\\n" +
+    adjustmentLabel + ": " + adjustmentValue + "\\n" +
+    "Delivery Charges: " + rupee(totals.delivery) + "\\n\\n" +
+    "━━━━━━━━━━━━━━━━━━━━\\n" +
+    "✅ *GRAND TOTAL: " + rupee(totals.grandTotal) + "*\\n" +
+    "━━━━━━━━━━━━━━━━━━━━\\n\\n" +
+    "Thank you!";
   $id("cart-order").href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
   saveCart();
 }
