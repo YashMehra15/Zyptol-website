@@ -1,11 +1,11 @@
 // Centralized product, pricing, and coupon configuration for Zyptol Home.
 window.ZYPTOL_CONFIG = {
   products: {
-    "Dishwash Gel": { price: 199, refillPrice: 99 },
-    "Hand Wash": { price: 149, refillPrice: 99 },
-    "Glass Cleaner": { price: 179, refillPrice: 99 },
-    "Toilet Cleaner": { price: 189, refillPrice: 99 },
-    "Floor Cleaner": { price: 229, refillPrice: 119 }
+    "Dishwash Gel": { price: 129, refillPrice: 79 },
+    "Hand Wash": { price: 99, refillPrice: 79 },
+    "Glass Cleaner": { price: 119, refillPrice: 79 },
+    "Toilet Cleaner": { price: 129, refillPrice: 79 },
+    "Floor Cleaner": { price: 149, refillPrice: 99 }
   },
   coupons: {
     "ZYPTOL10": { type: "percent", value: 10, minOrder: 499, description: "10% off orders ₹499+" },
